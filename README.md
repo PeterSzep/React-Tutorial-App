@@ -1,8 +1,20 @@
-# React + Vite
+# 🎬 Movie Search App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a React application built as part of my journey to learn modern web development. It allows users to browse popular movies and manage a personal list of favorites.
 
-Currently, two official plugins are available:
+## 📚 About This Project
+This project was developed while following the tutorial: 
+**[Learn React With This ONE Project](https://www.youtube.com/watch?v=G6D9cBaLViA)** by *Tech With Tim*.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Key Concepts Learned:
+- ⚛️ **React Fundamentals:** Components, JSX, and Props.
+- 🎣 **Hooks:** Using `useState` and `useEffect` for state management and side effects
+- 🌐 **API Integration:** Fetching real-time movie data from the TMDB API.
+- 🗃️ **Context API:** Managing global state for the "Favorites" functionality.
+- 🛣️ **Routing:** Implementing navigation between the Home and Favorites pages.
+
+## 🚀 Tech Stack
+- **React**
+- **Vite** (Build Tool)
+- **CSS3** (Custom Styling)
+- **TMDB API** (Movie Database)

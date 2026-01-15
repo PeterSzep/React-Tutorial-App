@@ -28,6 +28,8 @@ function Home() {
   }, []);
 
   const handleSearch = async (e) => {
+    //type=submit button refreshes the page when clicked
+    //this prevents that
     e.preventDefault();
     if (!searchQuery.trim()){
       return
